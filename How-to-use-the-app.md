@@ -20,7 +20,18 @@ How to use the app:
    the first one on the left is the back button which bring you back to the main window,the second button called hash data which hashes the 
    data you put in the text input field. The third button called compare hash with hashed file it checks if the data that you put (i hope
    you put the hashed data to the text input) and the buttons compares the 2 hashes if are the same and it tells you if the are or not.
-   The fourth button called 
+   The fourth button called compare hash from unhashed file, it hashes the data from the file and it compares it with the hashed data
+   you provide to the text input. The fifth button called hash from file and store in new it first needs the file that it's going to take
+   the data and then the folder you want to save the new file (the name of the result will be md5_results.txt). The final button for this
+   window is called compare files with hashes which it truly does what it says, you choose the files and then it compares the hashes.
+6) On the final window which is the sha512, it has 6 buttons too,the first one is the back button (it's mentioned above), the second one 
+   named hash data it does exactly whatever it says (it hashes the data with sha algorithm 512, the third one called compare hash with 
+   with hashed file, it does exactly the same thing as the one mentioned on md5 window but with sha algorithm. The fourth button
+   named hash from file and store in new, it does exactly whatever it says (it's also mentioned on md5) and guess what, it hashes data from
+   a file and it stores it to another and the result file name will be sha512_results.txt. The last button called compare files with hashes
+   it compares 2 files that you choose (if their hashes are the same) the files must have hashed data stored and not regular one.
+7) For mobile everything is the same so no further explanation needed. If you find any bag feel free to tell me here with a pull request
+   or even if you have an idea to upgrade the app and put more algorithms or choices.
 
 
 
